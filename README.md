@@ -1,13 +1,8 @@
 # AI Skills — Daily SKILL.md Collection for Every AI Coding Platform
 
-Free, working `SKILL.md` skills by **Arman Ahmed** (AI Engineering, Karachi) — two new
-trending, pain-point skills every day. Each skill solves one real job: give it inputs,
-get a finished output. Standard format, so the same file works in **Claude Code,
-Cursor, Codex, GitHub Copilot, Windsurf, Gemini CLI** and any chat AI.
+Free, working `SKILL.md` skills by **Arman Ahmed** (AI Engineering, Karachi) — two new trending, pain-point skills every day. Each skill solves one real job: give it inputs, get a finished output. Standard format, so the same file works in **Claude Code, Cursor, Codex, GitHub Copilot, Windsurf, Gemini CLI** and any chat AI.
 
-Skills are deliberately different ideas from the day's projects — practical tools a
-user runs to get work done: generate a viral video, write a winning proposal, and
-whatever is trending next.
+Skills are deliberately different ideas from the day's projects — practical tools a user runs to get work done: generate a viral video, write a winning proposal, and whatever is trending next.
 
 ## Skills index
 
@@ -15,9 +10,12 @@ whatever is trending next.
 |---|---|---|---|
 | 2026-12-25 | [viral-ugc-video](2026-12-25/viral-ugc-video/SKILL.md) | "I don't know what my product video should say" | 5 ranked hooks, 30s timed script + shot list, AI video prompts per shot, captions, CTA, posting checklist |
 | 2026-12-25 | [winning-client-proposal](2026-12-25/winning-client-proposal/SKILL.md) | "My proposals get views but no replies" | Pain-first proposal: hook, diagnosis, milestone plan, price framing, real proof, CTA + 3-day follow-up |
+| 2026-12-26 | [whatsapp-lead-reply](skills/whatsapp-lead-reply/SKILL.md) | "Leads message once and vanish; slow, generic replies kill the conversation" | 3 paste-ready replies: direct answer, qualifier, honest follow-up offer |
+| 2026-12-26 | [ats-resume-tailor](skills/ats-resume-tailor/SKILL.md) | "My resume is written for humans; ATS keyword screens reject it first" | Tailored resume mirroring the posting, gap report, nothing invented |
+| 2026-12-27 | [local-review-reply](skills/local-review-reply/SKILL.md) | "Bad reviews sit unanswered while happy customers say nothing" | Owner replies to every review, private-recovery drafts, review-request copy |
+| 2026-12-27 | [invoice-chase-email](skills/invoice-chase-email/SKILL.md) | "Chasing late invoices is late, vague and embarrassing" | Escalating chase sequence: day-3 nudge to day-30 final notice |
 
-Each skill folder contains `SKILL.md` (the skill), `README.md` (SEO + install),
-`LINKEDIN.md` (post draft) and `output.png` (example output picture).
+Each skill folder contains `SKILL.md` (the skill), `README.md` (SEO + install), `LINKEDIN.md` (post draft) and `output.png` (example output picture).
 
 ## Install / use
 
@@ -26,12 +24,11 @@ Each skill folder contains `SKILL.md` (the skill), `README.md` (SEO + install),
 - **Codex / Gemini CLI / Windsurf / Copilot:** paste `SKILL.md` into chat or your `AGENTS.md`/instructions, invoke by name.
 - **Any chat AI:** paste the file, give your inputs, get the output.
 
-No API keys, no dependencies. Guardrails in every skill: no invented claims, clients,
-results or earnings; prices always set by you.
+No API keys, no dependencies. Guardrails in every skill: no invented claims, clients, results or earnings; prices always set by you.
 
 ## Author
 
 **Arman Ahmed** — AI agents, AI receptionists, automation and UGC systems, Karachi, Pakistan.
-GitHub: https://github.com/armanahmed3 · LinkedIn: https://www.linkedin.com/in/arman-ahmed-978b13300/
+GitHub: https://github.com/armanahmed3 · LinkedIn: https://www.linkedin.com/in/arman-ahmed-978b13300
 
 MIT licence — use, fork and ship. A star helps other builders find these.
