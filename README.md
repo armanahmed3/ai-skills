@@ -14,6 +14,8 @@ Skills are deliberately different ideas from the day's projects — practical to
 | 2026-12-26 | [ats-resume-tailor](skills/ats-resume-tailor/SKILL.md) | "My resume is written for humans; ATS keyword screens reject it first" | Tailored resume mirroring the posting, gap report, nothing invented |
 | 2026-12-27 | [local-review-reply](skills/local-review-reply/SKILL.md) | "Bad reviews sit unanswered while happy customers say nothing" | Owner replies to every review, private-recovery drafts, review-request copy |
 | 2026-12-27 | [invoice-chase-email](skills/invoice-chase-email/SKILL.md) | "Chasing late invoices is late, vague and embarrassing" | Escalating chase sequence: day-3 nudge to day-30 final notice |
+| 2026-12-28 | [price-increase-email](skills/price-increase-email/SKILL.md) | "Raising prices feels like risking the client; apologetic emails invite pushback" | Confident price-increase email with reason, effective date, grandfathering option |
+| 2026-12-28 | [testimonial-request](skills/testimonial-request/SKILL.md) | "Happy clients are the best marketing and the least collected" | Timed two-minute testimonial ask, 3-question prompt, case snippet, permission line |
 
 Each skill folder contains `SKILL.md` (the skill), `README.md` (SEO + install), `LINKEDIN.md` (post draft) and `output.png` (example output picture).
 
