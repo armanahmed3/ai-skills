@@ -16,6 +16,8 @@ Skills are deliberately different ideas from the day's projects — practical to
 | 2026-12-27 | [invoice-chase-email](skills/invoice-chase-email/SKILL.md) | "Chasing late invoices is late, vague and embarrassing" | Escalating chase sequence: day-3 nudge to day-30 final notice |
 | 2026-12-28 | [price-increase-email](skills/price-increase-email/SKILL.md) | "Raising prices feels like risking the client; apologetic emails invite pushback" | Confident price-increase email with reason, effective date, grandfathering option |
 | 2026-12-28 | [testimonial-request](skills/testimonial-request/SKILL.md) | "Happy clients are the best marketing and the least collected" | Timed two-minute testimonial ask, 3-question prompt, case snippet, permission line |
+| 2026-12-29 | [no-show-reminder-sequence](skills/no-show-reminder-sequence/SKILL.md) | "Clients book, then forget — empty chairs and lost revenue" | Appointment reminder sequence that cuts no-shows, with reschedule and waitlist-fill messages |
+| 2026-12-29 | [refund-save-reply](skills/refund-save-reply/SKILL.md) | "Refund and cancellation requests arrive angry and end relationships" | Calm save replies that protect the relationship without inventing offers or admitting unverified facts |
 
 Each skill folder contains `SKILL.md` (the skill), `README.md` (SEO + install), `LINKEDIN.md` (post draft) and `output.png` (example output picture).
 
@@ -32,5 +34,4 @@ No API keys, no dependencies. Guardrails in every skill: no invented claims, cli
 
 **Arman Ahmed** — AI agents, AI receptionists, automation and UGC systems, Karachi, Pakistan.
 GitHub: https://github.com/armanahmed3 · LinkedIn: https://www.linkedin.com/in/arman-ahmed-978b13300
-
 MIT licence — use, fork and ship. A star helps other builders find these.
