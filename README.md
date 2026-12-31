@@ -20,6 +20,8 @@ Skills are deliberately different ideas from the day's projects — practical to
 | 2026-12-29 | [refund-save-reply](skills/refund-save-reply/SKILL.md) | "Refund and cancellation requests arrive angry and end relationships" | Calm save replies that protect the relationship without inventing offers or admitting unverified facts |
 | 2026-12-30 | [quote-follow-up-sequence](skills/quote-follow-up-sequence/SKILL.md) | "Quotes go silent after sending, and follow-ups risk inventing discounts" | Follow-up sequence for silent quotes without inventing discounts |
 | 2026-12-30 | [support-escalation-brief](skills/support-escalation-brief/SKILL.md) | "Messy support threads need a clear engineering escalation" | Engineering escalation brief from a messy support thread, no invented root cause |
+| 2026-12-31 | [abandoned-cart-recovery](skills/abandoned-cart-recovery/SKILL.md) | "Abandoned carts" | Timed recovery sequence using only real store facts 
+| 2026-12-31 | [client-onboarding-welcome](skills/client-onboarding-welcome/SKILL.md) | "Messy client onboarding" | Welcome pack from the real agreement only 
 
 Each skill folder contains `SKILL.md` (the skill), `README.md` (SEO + install), `LINKEDIN.md` (post draft) and `output.png` (example output picture).
 
