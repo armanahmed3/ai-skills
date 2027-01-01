@@ -22,6 +22,8 @@ Skills are deliberately different ideas from the day's projects — practical to
 | 2026-12-30 | [support-escalation-brief](skills/support-escalation-brief/SKILL.md) | "Messy support threads need a clear engineering escalation" | Engineering escalation brief from a messy support thread, no invented root cause |
 | 2026-12-31 | [abandoned-cart-recovery](skills/abandoned-cart-recovery/SKILL.md) | "Abandoned carts" | Timed recovery sequence using only real store facts 
 | 2026-12-31 | [client-onboarding-welcome](skills/client-onboarding-welcome/SKILL.md) | "Messy client onboarding" | Welcome pack from the real agreement only 
+| 2027-01-01 | [webinar-registration-reminder](skills/webinar-registration-reminder/SKILL.md) | Registrants sign up then do not show | Reminder sequence using only real session facts |
+| 2027-01-01 | [podcast-guest-outreach](skills/podcast-guest-outreach/SKILL.md) | Guest pitches are generic and get ignored | Personalised pitch emails from real guest work, no invented audience numbers 
 
 Each skill folder contains `SKILL.md` (the skill), `README.md` (SEO + install), `LINKEDIN.md` (post draft) and `output.png` (example output picture).
 
