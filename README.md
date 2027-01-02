@@ -24,6 +24,9 @@ Skills are deliberately different ideas from the day's projects — practical to
 | 2026-12-31 | [client-onboarding-welcome](skills/client-onboarding-welcome/SKILL.md) | "Messy client onboarding" | Welcome pack from the real agreement only 
 | 2027-01-01 | [webinar-registration-reminder](skills/webinar-registration-reminder/SKILL.md) | Registrants sign up then do not show | Reminder sequence using only real session facts |
 | 2027-01-01 | [podcast-guest-outreach](skills/podcast-guest-outreach/SKILL.md) | Guest pitches are generic and get ignored | Personalised pitch emails from real guest work, no invented audience numbers 
+| 2027-01-02 | [referral-ask-sequence](skills/referral-ask-sequence/SKILL.md) | Happy clients would refer, but nobody asks at the right moment | Timed referral ask sequence using only real client results, no invented incentives |
+| 2027-01-02 | [appointment-waitlist-fill](skills/appointment-waitlist-fill/SKILL.md) | Cancelled slots stay empty while waitlisted clients wait | Waitlist fill messages that offer the real slot to the right clients first, no invented urgency 
+
 
 Each skill folder contains `SKILL.md` (the skill), `README.md` (SEO + install), `LINKEDIN.md` (post draft) and `output.png` (example output picture).
 
